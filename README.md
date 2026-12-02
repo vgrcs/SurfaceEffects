@@ -3,6 +3,11 @@
 SurfaceEffects is a Rocq mechanization of a language with regions, mutable
 references, dynamic traces, and executable surface effects.
 
+Based on V. Rodrigues and M. Fluet, *Surface Effects for Deterministic
+Parallelism*, Symposium on Trends in Functional Programming (TFP), 2015.
+This repository extends that work with a small-step semantics and mechanized
+proofs of surface-effect correctness and checked scheduler determinism.
+
 The current paper-facing semantics is a small-step continuation machine. The
 paper-facing theorem facade is:
 
